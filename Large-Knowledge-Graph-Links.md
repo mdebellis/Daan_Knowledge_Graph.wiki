@@ -20,4 +20,4 @@ SDG-FTI indexes two properties: goalDescription and indicatorDescription (rememb
 
 NGO-FTI indexes the description, ngoName, missionStatement, and vision.  Note: I just realized there is a Dublin Core annotation property also called description. That shouldn't be a problem since it is in a different namespace but I think I'll delete it because it's hardly used and could lead to confusion. In AllegroGraph the dublin core property has a capital D. 
 
-[NGO CBFRT2 6-14-23](https://drive.google.com/file/d/1McocETQG7XJQBB5ccL4LJ7b7hhTOywhA/view?usp=sharing)
+[NGO CBFRT2 6-14-23](https://drive.google.com/file/d/1J2PRJc-z8VOMY4uhXC14147Iiv5p3-y9/view?usp=sharing)
