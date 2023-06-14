@@ -1,6 +1,3 @@
-This page contains links to knowledge graphs that are too large to upload to Github. 
+I've removed earlier versions. This is the latest version with no duplicate triples and all the data from the current database loaded: [Daan Knowledge Graph Complete 6-13-23](https://drive.google.com/file/d/1s6-pZriJ8EeTWkc1g48Hj8QHkKdzJt-K/view?usp=sharing)
 
-1) First knowledge Graph with uploaded data. From 6/13/23. Knowledge graph with data from contacts csv file:
-[NGO Contacts 6-13-23.ttl](https://drive.google.com/file/d/17EyJYicufzjF7GmlMzC6TACGxj73D-pY/view?usp=sharing)
-
-2) This is the knowledge graph from 1 with the Background tables added: [NGO Contacts and Background 6-13-23.ttl](https://drive.google.com/file/d/17EyJYicufzjF7GmlMzC6TACGxj73D-pY/view?usp=sharing)
+Note: I haven't added the FTIs for the ontology yet. Also, I need to do some transformation of the data. E.g., generate labels for the NGOs, transform literals to appropriate datatypes such as xsd:integer, etc. 
