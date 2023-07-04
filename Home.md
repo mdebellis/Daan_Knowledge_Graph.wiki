@@ -1,1 +1,3 @@
-Welcome to the Daan_Knowledge_Graph wiki! [Large Knowledge Graph Links](Large-Knowledge-Graph-Links) page for links to large knowledge graph repositories.
+Welcome to the Daan_Knowledge_Graph wiki. As of now we are using this to store the knowledge graph repositories. Each repository will have its own page. That page will have a link to the repository in Google drive and a history of where the data was loaded from and what changes were made. 
+
+[Knowledge Graph 6-14-23](https://github.com/mdebellis/Daan_Knowledge_Graph/wiki/Knowledge-Graph-6-14-23)
