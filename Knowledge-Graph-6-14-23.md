@@ -1,6 +1,4 @@
-I've removed earlier versions. This is the latest version with no duplicate triples and all the data from the current database loaded: [Daan Knowledge Graph Complete 6-13-23](https://drive.google.com/file/d/1s6-pZriJ8EeTWkc1g48Hj8QHkKdzJt-K/view?usp=sharing)
-
-The latest version is the link below. I'm using the following naming scheme for the files:
+I'm using the following naming scheme for the files:
 
 c: The contacts table is loaded
 
