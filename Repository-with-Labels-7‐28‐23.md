@@ -1,0 +1,1 @@
+I ran a SPARQL transformation to transfer the ngoNames from the current repository to their rdfs:label property. The revised repository is here: [NGO CFBLL 7-28-23.ttl](https://drive.google.com/file/d/1hU1tA7RIQIKXqEBwaD5pbS48QfaW0fX9/view?usp=sharing)
