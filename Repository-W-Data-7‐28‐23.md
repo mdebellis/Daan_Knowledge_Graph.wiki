@@ -1,0 +1,1 @@
+Here is the link for the latest AllegroGraph repository with the data loaded: [NGO CBFL 7-28-23.ttl](https://drive.google.com/file/d/1FAKQRThQ9HfK2sBKDINvZkLIOyzthShl/view?usp=sharing)  The letters indicate the various CSV files that have been loaded in the order they were loaded: Contacts, Background, Finance, Location. 
