@@ -13,4 +13,6 @@ This takes the last graph and adds the following:
 
 5) I deleted any duplicate triples, I think I added some redundant triples but I wanted to make sure all the needed links were there so we didn't need to run the reasoner. 
 
-[NGO SDG Target Keywords 8-15-23](https://drive.google.com/file/d/1yW1L2-Xz_YLM2v18-il1slXUW6bgLNmQ/view?usp=sharing)
+6) Additional Edit: I replaced the previous file with a newer version. The previous version didn't have rdfs:label values for the CSR objects, this one does. 
+
+[NGO SDG Target Keywords 8-16-23](https://drive.google.com/file/d/1NYuyev5K6tAYwYvREkLP1R9ainv1MpCP/view?usp=sharing)
