@@ -1,5 +1,6 @@
 Previous Version: [NGOs w SDG Links](https://github.com/mdebellis/Daan_Knowledge_Graph/wiki/Knowledge-Graph-w-NGOs-and-SDGs-Links)  
 This version has NGOs and CSRs. It has links for the NGOs and the SDGs but this version has links to Targets as well as Goals. 
+
 Note from 8-18-23: Updates this to new version. There was an issue with the links from Goal 5 to its Targets. It has been fixed. 
 
 This takes the last graph and adds the following:
