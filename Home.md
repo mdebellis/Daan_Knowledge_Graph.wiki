@@ -2,5 +2,5 @@ Welcome to the Daan_Knowledge_Graph wiki. As of now we are using this to store t
 
 Going to post the Wiki page for the latest graph on this page so people don't have to compare dates: 
 
-[Daan Match Knowledge Graph 9-25-23](https://github.com/mdebellis/Daan_Knowledge_Graph/wiki/KG-9%E2%80%9025%E2%80%9023)
+[KG-9-26-23](https://github.com/mdebellis/Daan_Knowledge_Graph/wiki/KG%E2%80%909%E2%80%9026%E2%80%9023)
 
