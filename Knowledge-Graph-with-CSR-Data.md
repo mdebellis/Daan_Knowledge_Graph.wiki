@@ -1,5 +1,4 @@
-Here is a link to the latest knowledge graph with CSR data loaded: [NGO CFBLL CSR 8-4-23](https://drive.google.com/file/d/1w6JePgfTooh95POD-QgzAqutAvRITCUI/view?usp=drive_link)
-
+Keeping page to preserve history, but deleted the file to free up some space on MD's Google drive which is getting full. Here is a link to the latest knowledge graph with CSR data loaded: NGO CFBLL CSR 8-4-23
 C: Contacts File
 F: Finance File
 B: Background File
